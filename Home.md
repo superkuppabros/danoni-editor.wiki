@@ -1,1 +1,5 @@
-Welcome to the danoni-editor wiki!
+こちらはDancing☆Onigiriエディタのwikiになります。
+詳細な使い方や仕様等はこちらに順次記載していきたいと思います。
+
+このwikiはgithubアカウントをお持ちの方ならどなたでも更新可能です。
+新しい記事の執筆、情報の修正等いただけると助かります。
