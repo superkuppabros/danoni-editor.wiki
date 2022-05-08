@@ -1,0 +1,19 @@
+## KeyConfig
+
+独自のキー定義を導入することが出来る。  
+作成したキー定義ファイルをドロップすることで、起動画面のキーの選択肢に表示されるようになる。   
+ファイルの仕様については[カスタムキー定義ファイルの仕様](https://github.com/superkuppabros/danoni-editor/wiki/%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E3%82%AD%E3%83%BC%E5%AE%9A%E7%BE%A9%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E4%BB%95%E6%A7%98)を参照。
+
+## Options
+
+### Direction
+
+エディタ上で譜面の進む方向を指定する。Downwardにすると他のエディタに近い見た目となる。
+
+### Freeze Highlight
+
+氷矢の帯を塗りつぶすかどうかを指定する。
+
+### Simultaneous Threshold
+
+同行にノーツが配置される猶予時間を指定する。0にすると完全に無効になる。
