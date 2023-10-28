@@ -1,6 +1,6 @@
 ## [danoni-editor wiki](https://github.com/superkuppabros/danoni-editor/wiki)
 
-## 日本語
+## 日本語ドキュメント
 ---
 ### 簡易ガイド
 - [譜面作成の流れ](譜面作成の流れ)
@@ -15,7 +15,7 @@
 - [更新履歴](更新履歴)
 - [非標準キーのエディタ定義まとめ](非標準キーのエディタ定義まとめ)
 ---
-## 英語
+## English Documentation
 ---
 ### Quick guide
 - [Overview](Overview)
