@@ -1,3 +1,5 @@
+<img src="https://github.com/superkuppabros/danoni-editor/assets/44026291/169f5e9d-1487-46e2-9d16-22bc2cb362bf" width="50%">
+
 ## KeyConfig
 
 独自のキー定義を導入することが出来る。  
