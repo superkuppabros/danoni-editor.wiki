@@ -5,7 +5,7 @@
 https://github.com/cwtickle/danoniplus-docs/wiki/HowtoMake
 
 ## 0. Default settings (scroll direction, original keymode settings)
-- From the title screen -> `[CONFIG]`, set the direction of the time axis of the music score.
+- From the title screen -> `[CONFIG]`, set the direction of the time axis of the chart.
 If you are familiar with the existing *DanOni* editor, you can set Direction:`[Downward]` to create a chart in a format similar to the traditional editor.
 
 <img src="https://github.com/superkuppabros/danoni-editor/assets/44026291/169f5e9d-1487-46e2-9d16-22bc2cb362bf" width="50%">
