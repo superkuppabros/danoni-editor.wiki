@@ -5,7 +5,7 @@
 ## KeyConfig
 - You can introduce your own key definitions.
 By dropping the key definition file you have created, it will appear in the key choices on the startup screen.
-See [Custom Key Definition File Specifications](./Custom Key Definition File Specifications) for file specifications.
+See [Custom Key Definition File Specifications](./Custom-Key-Definition-File-Specifications) for file specifications.
 
 ## Options
 ### Direction
