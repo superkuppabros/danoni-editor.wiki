@@ -21,3 +21,11 @@
 - [Overview](Overview)
 - [Quick Guide to Operation](Quick-Guide-to-Operation)
 ---
+### Details
+- [Preferences](Preferences)
+- [Custom Key Definition File Specifications](Custom-Key-Definition-File-Specifications)
+- [Chart data used for input/output](Chart-data-used-for-input-output)
+---
+### Others
+- [Editor definition summary of non-standard keymodes](Editor-definition-summary-of-nonstandard-keymodes)
+---
