@@ -20,7 +20,7 @@
 }
 ```
 
-## 11Wkey(alternate display mode)
+## 11Wkey(Alternate display mode)
 ```json
 {
 	"11W": {
