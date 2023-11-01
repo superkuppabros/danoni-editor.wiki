@@ -39,12 +39,12 @@
   | 11ikey | S, C(X), D, E(R), F, **G(H)**, J, M(<), K, I(O), L       |
   | 12key  | **G(H)**, N, J, M, K, <, L, >, U, I, 8(9), O             |
   | 13key  | A, S, D, F, **G(H)**, J, K, L, ;, **U, I, 8(9), O**          |
-  | 14key  | **G(H)**, N, J, M, K, <, L, >, Y(T), U, I, 8(9), O, P(@) |
+  | 14key  | **G(H)**, N, J, M, K, <, L, >, Y(T), U, I, 8(9), O, P(\[) |
   | 14ikey | Z, X, C, S, D, F, **G(H)**, J, K, L, **U, I, 8(9), O**       |
   | 15key  | W, E, 3(4), R, S, D, F, **G(H)**, J, K, L, U, I, 8(9), O |
   | 16ikey | Z, X, C, A, S, D, F, **G(H)**, J, K, L, ;, **U, I, 8(9), O** |
   | 17key  | A, Z, S, X, D, C, F, V, **G(H)**, N, J, M, K, <, L, >, ; |
-  | 23key  | W, E, 3(4), R, Z, S, X, D, C, F, V, **G(H)**, N, J, M, K, <, L, >, ;, U, I, 8(9), O |
+  | 23key  | W, E, 3(4), R, Z, S, X, D, C, F, V, **G(H)**, N, J, M, K, <, L, >, U, I, 8(9), O |
 
 ### Verlocity change frame operation
 
