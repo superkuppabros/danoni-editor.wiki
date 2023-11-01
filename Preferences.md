@@ -9,7 +9,7 @@ See [Custom Key Definition File Specifications](./Custom-Key-Definition-File-Spe
 
 ## Options
 ### Direction
-- Specifies the direction in which the score moves in the editor; setting it to "Downward" makes it look similar to other editors.
+- Specifies the direction in which the chart moves in the editor; setting it to "Downward" makes it look similar to other editors.
 
 ### Freeze Highlight
 - Specifies whether or not the freeze-arrow band is to be filled.
