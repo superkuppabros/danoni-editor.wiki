@@ -20,6 +20,42 @@
 }
 ```
 
+## 9dkey
+```json
+{
+	"9d": {
+		"id": 900,
+		"num": 9,
+		"keys": ["KeyS", "KeyD", "KeyF", "KeyT", "KeyY", "KeyU", "KeyJ", "KeyK", "KeyL"],
+		"chars": ["S", "D", "F", "T", "Y", "U", "J", "K", "L"],
+		"alternativeKeys": ["", "", "", "", "KeyH", "", "", "", ""],
+		"noteNames": [
+			"left_data",
+			"down_data",
+			"up_data",
+			"right_data",
+			"space_data",
+			"sleft_data",
+			"sdown_data",
+			"sup_data",
+			"sright_data"
+		],
+		"freezeNames": [
+			"frzLeft_data",
+			"frzDown_data",
+			"frzUp_data",
+			"frzRight_data",
+			"frzSpace_data",
+			"sfrzLeft_data",
+			"sfrzDown_data",
+			"sfrzUp_data",
+			"sfrzRight_data"
+		],
+		"colorGroup": [1, 1, 1, 0, 0, 0, 1, 1, 1]
+	}
+}
+```
+
 ## 11Wkey(Alternate display mode)
 ```json
 {
