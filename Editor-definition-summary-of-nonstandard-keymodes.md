@@ -3,7 +3,7 @@
 - From the first screen, go to CONFIG -> Upload a file containing the following key definitions to use
 - Change the "id" as needed.
 
-## 5key(Both hands)
+## 5key (Both hands)
 
 ```json
 {
