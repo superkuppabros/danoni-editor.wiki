@@ -24,27 +24,30 @@
 - Note input: Various keys (alternative keys)
 - Freeze note input: `Shift` + Various keys (alternative keys)
 
-  | keymodes | Corresponding key                                         |
-  | ------ | ---------------------------------------------------- |
-  | 5key   | **J(S), K(D), I(E), L(F), G(H)**                         |
-  | 7key   | S, D, F, **G(H)**, J, K, L                               |
-  | 7ikey  | Z(S), X(D), C(F), **J, K, I(O), L**                      |
-  | 8key   | S, D, F, **G(H)**, J, K, L, ;                            |
-  | 9Akey  | S, D, E(R), F, **G(H)**, J, K, I(O), L                   |
-  | 9Bkey  | A, S, D, F, **G(H)**, J, K, L, ;                         |
-  | 9ikey  | A, S, D, F, **G(H), J, K, I(O), L**                      |
-  | 11key  | S, D, F, **G(H)**, J, K, L, **U, I, 8(9), O**                |
-  | 11Lkey | W, E, 3(4), R, S, D, F, **G(H)**, J, K, L                |
-  | 11Wkey | S, D, F, **G(H)**, J, K, L, 2(1), T, Y, 0(-)             |
-  | 11ikey | S, C(X), D, E(R), F, **G(H)**, J, M(<), K, I(O), L       |
-  | 12key  | **G(H)**, N, J, M, K, <, L, >, U, I, 8(9), O             |
-  | 13key  | A, S, D, F, **G(H)**, J, K, L, ;, **U, I, 8(9), O**          |
-  | 14key  | **G(H)**, N, J, M, K, <, L, >, Y(T), U, I, 8(9), O, P(\[) |
-  | 14ikey | Z, X, C, S, D, F, **G(H)**, J, K, L, **U, I, 8(9), O**       |
-  | 15key  | W, E, 3(4), R, S, D, F, **G(H)**, J, K, L, U, I, 8(9), O |
-  | 16ikey | Z, X, C, A, S, D, F, **G(H)**, J, K, L, ;, **U, I, 8(9), O** |
-  | 17key  | A, Z, S, X, D, C, F, V, **G(H)**, N, J, M, K, <, L, >, ; |
-  | 23key  | W, E, 3(4), R, Z, S, X, D, C, F, V, **G(H)**, N, J, M, K, <, L, >, U, I, 8(9), O |
+  | keymodes | orderNo | Corresponding key                              |
+  | ------ | ----- | -------------------------------------------------- |
+  | 5key   | 1     | **J(S), K(D), I(E), L(F), G(H)**                   |
+  |        | 2     | **G(H), J(S), K(D), I(E), L(F)**                   |
+  |        | 3     | D,    F,    **G(H)**, J,    K                      |
+  | 7key   |       | S, D, F, **G(H)**, J, K, L                         |
+  | 7ikey  |       | Z(S), X(D), C(F), **J, K, I(O), L**                |
+  | 8key   |       | S, D, F, **G(H)**, J, K, L, ;                      |
+  | 9Akey  |       | S, D, E(R), F, **G(H)**, J, K, I(O), L             |
+  | 9Bkey  |       | A, S, D, F, **G(H)**, J, K, L, ;                   |
+  | 9ikey  |       | A, S, D, F, **G(H), J, K, I(O), L**                |
+  | 11key  |       | S, D, F, **G(H)**, J, K, L, **U, I, 8(9), O**      |
+  | 11Lkey |       | W, E, 3(4), R, S, D, F, **G(H)**, J, K, L          |
+  | 11Wkey | 1     | S, D, F, **G(H)**, J, K, L, 2(1), T, Y, 0(-)       |
+  |        | 2     | 2(1), S, D, F, T, **G(H)**, Y, J, K, L, 0(-)       |
+  | 11ikey |       | S, C(X), D, E(R), F, **G(H)**, J, M(<), K, I(O), L |
+  | 12key  |       | **G(H)**, N, J, M, K, <, L, >, U, I, 8(9), O       |
+  | 13key  |       | A, S, D, F, **G(H)**, J, K, L, ;, **U, I, 8(9), O**|
+  | 14key  |       | **G(H)**, N, J, M, K, <, L, >, Y(T), U, I, 8(9), O, P(@) |
+  | 14ikey |       | Z, X, C, S, D, F, **G(H)**, J, K, L, **U, I, 8(9), O**   |
+  | 15key  |       | W, E, 3(4), R, S, D, F, **G(H)**, J, K, L, U, I, 8(9), O |
+  | 16ikey |       | Z, X, C, A, S, D, F, **G(H)**, J, K, L, ;, **U, I, 8(9), O** |
+  | 17key  |       | A, Z, S, X, D, C, F, V, **G(H)**, N, J, M, K, <, L, >, ; |
+  | 23key  |       | W, E, 3(4), R, Z, S, X, D, C, F, V, **G(H)**, N, J, M, K, <, L, >, U, I, 8(9), O |
 
 ### Verlocity change frame operation
 
