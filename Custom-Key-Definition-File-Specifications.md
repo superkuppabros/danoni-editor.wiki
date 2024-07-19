@@ -20,6 +20,8 @@ It is in [JSON](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/G
 |orderKeyTypes|Array(Number)||Specifies which of keys/keysEtc to assign to each orderGroups. Default is 0. 1 or more should be specified when selecting from keysEtc.|
 
 ### Default keymode settings
+- The following is **different** from the JSON format. Please treat them as a reference for setting values.
+- When defining custom keymodes, be careful not to use the same keymode name or id name.
 ```ts
 export const DefaultKeyConfig: KeyConfig = {
   "5": {
