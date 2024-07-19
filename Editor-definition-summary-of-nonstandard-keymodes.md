@@ -4,7 +4,11 @@
 - Change the "id" as needed.
 
 ## 5key (Both hands)
+- Since ver 3.3.0 or later, it is possible to display the data by pressing `Ctrl` + `Q` from the editor itself, so it is not necessary to specify the data.
+- Data saved with the following specification can be loaded in the standard format by appending `, order: [0, 1, 4, 2, 3]` after `, keyKind: "5"` in the saved data.
 
+<details>
+<summary>5key (Both hands)</summary>
 ```json
 {
 	"5": {
@@ -19,8 +23,14 @@
 	},
 }
 ```
+</details>
 
 ## 11Wkey (Alternate display mode)
+- Since ver 3.3.0 or later, it is possible to display the data by pressing `Ctrl` + `Q` from the editor itself, so it is not necessary to specify the data.
+- Data saved with the following specification can be loaded in the standard format by appending `, order: [7, 0, 1, 2, 8, 3, 9, 4, 5, 6, 10]` after `, keyKind: "11W"` in the saved data.
+
+<details>
+<summary>11Wkey (Alternate display mode)</summary>
 ```json
 {
 	"11W": {
@@ -35,7 +45,7 @@
 	},
 }
 ```
-
+</details>
 
 ## 6key
 ```json
