@@ -62,6 +62,10 @@
 - Delete Row: `BackSpace`
 - Row-by-Row Note Movement: `Ctrl` + `↑↓`
 
+### Switch lane display (Ctrl + Q)
+
+<img src="https://github.com/user-attachments/assets/4b5f7fd7-78d0-4931-bfcd-a6b2c52b2470" width="30%"><img src="https://github.com/user-attachments/assets/e4309124-fecc-4594-a6dd-0a5964da012c" width="30%"><img src="https://github.com/user-attachments/assets/a2420b04-8b6b-4822-aa99-56335dc79982" width="30%">
+
 ### Other operations
 
 - Move next/previous page or label:（◁, ▷）
