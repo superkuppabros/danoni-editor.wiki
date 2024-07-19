@@ -11,8 +11,8 @@
 <summary>5key (Both hands)</summary>
 ```json
 {
-	"5": {
-		"id": 1,
+	"5_A": {
+		"id": 101,
 		"num": 5,
 		"chars": ["D", "F", "G", "J", "K"],
 		"keys": ["KeyD", "KeyF", "KeyG", "KeyJ", "KeyK"],
@@ -33,8 +33,8 @@
 <summary>11Wkey (Alternate display mode)</summary>
 ```json
 {
-	"11W": {
-		"id": 10,
+	"11W_A": {
+		"id": 102,
 		"num": 11,
 		"keys": ["Digit2", "KeyS", "KeyD", "KeyF", "KeyT", "KeyG", "KeyY", "KeyJ", "KeyK", "KeyL", "Digit0"],
 		"chars": ["1", "S", "D", "F", "T", "G", "Y", "J", "K", "L", "0"],
