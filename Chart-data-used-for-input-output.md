@@ -10,7 +10,9 @@
 |es_label|Label list (Page by tempo change)|1,3|
 |es_startNumber|Start Number by tempo change|350,800|
 |es_bpm|BPM by tempo change|140,180|
+|es_pageBlockNumber|Number of blocks on page|8,7|
 |es_scoreNumber|Chart number|2|
+|es_scorePrefix|Chart prefix|a|
 
 ## Data available as a save file
 - The following data are currently available as save files
