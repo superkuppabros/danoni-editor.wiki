@@ -8,6 +8,14 @@ By dropping the key definition file you have created, it will appear in the key 
 See [Custom Key Definition File Specifications](./Custom-Key-Definition-File-Specifications) for file specifications.
 
 ## Options
+### Keyboard Input
+- Toggle whether keyboard input is accepted or not.
+If set here, you can also use Ctrl + `,` to toggle.
+
+### Click/Tap Input
+- Toggles whether to accept input by click/tap.
+Even when set here, click operation can be toggled by pressing Ctrl + `.` and Ctrl + `/` for wheel operation.
+
 ### Direction
 - Specifies the direction in which the chart moves in the editor; setting it to "Downward" makes it look similar to other editors.
 
