@@ -1,6 +1,6 @@
 **[English](Preferences) | Japanese**
 
-<img src="https://github.com/superkuppabros/danoni-editor/assets/44026291/169f5e9d-1487-46e2-9d16-22bc2cb362bf" width="50%">
+<img src="https://github.com/user-attachments/assets/6db78a42-9ddf-4ad8-9fe2-b3b1d89156c6" width="50%">
 
 ## KeyConfig
 
