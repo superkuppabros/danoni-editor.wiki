@@ -122,6 +122,44 @@
 	},
 }
 ```
+## 10Akey
+```json
+{
+    "10A": {
+        "id": 1001,
+        "num": 10,
+        "chars": ["S", "D", "F", "G", "J", "K", "L", "W", "I", "O"],
+        "keys": ["KeyS", "KeyD", "KeyF", "KeyG", "KeyJ", "KeyK", "KeyL", "KeyW", "KeyI", "KeyO"],
+        "alternativeKeys": ["", "", "", "KeyH", "", "", "", "KeyU", "", ""],
+        "noteNames": [
+            "left_data",
+            "leftdia_data",
+            "down_data",
+            "space_data",
+            "up_data",
+            "rightdia_data",
+            "right_data",
+            "sleft_data",
+            "sdown_data",
+            "sright_data"
+        ],
+        "freezeNames": [
+            "frzLeft_data",
+            "frzLdia_data",
+            "frzDown_data",
+            "frzSpace_data",
+            "frzUp_data",
+            "frzRdia_data",
+            "frzRight_data",
+            "sfrzLeft_data",
+            "sfrzDown_data",
+            "sfrzRight_data"
+        ],
+        "colorGroup": [0, 1, 0, 2, 0, 1, 0, 3, 3, 3]
+    }
+}
+```
+
 ## 11fkey
 ```json
 {
